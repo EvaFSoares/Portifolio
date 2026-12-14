@@ -75,7 +75,6 @@ h1 span{display:inline-block}
 /* blocos */
 .bloco{max-width:900px;margin:0 auto;padding:4rem 1.5rem 0}
 h2{font-family:'Fraunces',serif;font-size:2.2rem;margin-bottom:1.2rem;color:var(--dest);text-shadow:0 1px 12px rgba(10,15,30,.55)}
-.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
 .cartao{background:var(--card);border:1.5px solid var(--borda);border-radius:28px;padding:1.6rem;display:flex;flex-direction:column;gap:.9rem;align-items:flex-start;backdrop-filter:blur(4px)}
 .cartao h3{font-family:'Fraunces',serif;color:var(--dest)}
 dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem}
