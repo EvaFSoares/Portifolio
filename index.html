@@ -8,10 +8,22 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="ceu" id="ceu" aria-hidden="true"></div>
+<div class="ceu" aria-hidden="true">
+  <div class="fundo-noite"></div>
+  <div class="nuvens" id="nuvens"></div>
+  <div class="chuva" id="chuva"></div>
+  <div class="veu" id="veu"></div>
+</div>
+<div id="cursor" aria-hidden="true">
+  <svg class="sol" viewBox="0 0 32 32"><g stroke="#fffbe6" stroke-width="2" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g><circle cx="16" cy="16" r="6" fill="#fffdf2"/></svg>
+  <svg class="lua" viewBox="0 0 32 32"><defs><mask id="corte"><rect width="32" height="32" fill="#fff"/><circle cx="21" cy="13" r="10" fill="#000"/></mask></defs><circle cx="15" cy="16" r="11" fill="#f1f1e6" mask="url(#corte)"/></svg>
+</div>
 
 <header class="barra">
-  <a class="logo" href="#inicio">Portifólio</a>
+  <div class="esq">
+    <button id="tema" class="btn btn-mini" type="button" aria-pressed="false">☾ Modo escuro</button>
+    <a class="logo" href="#inicio">Portifólio</a>
+  </div>
   <nav>
     <a class="btn btn-mini" href="#inicio">Início</a>
     <a class="btn btn-mini" href="#sobre">Sobre mim</a>
@@ -23,8 +35,7 @@
 <main>
   <section id="inicio" class="hero">
     <div class="foto-wrap">
-      <span class="anel anel-1"></span>
-      <span class="anel anel-2"></span>
+      <span class="raios-caixa"><i class="r1"></i><i class="r2"></i></span>
       <img id="foto" class="foto" src="fotoComOculos.jpg" alt="Minha foto">
     </div>
     <h1 id="nome">Victor</h1>
@@ -59,10 +70,10 @@
   <section id="contato" class="bloco">
     <h2>Contato</h2>
     <div class="contatos">
-      <a class="contato-item" href="mailto:eva@ferreirasoares508.com"><small>E-mail</small>victorferreirasoares508@gmail.com</a>
-      <a class="contato-item" href="#"><small>WhatsApp</small>a preencher</a>
+      <a class="contato-item" href="mailto:victorferreirasoares508@gmail.com"><small>E-mail</small>victorferreirasoares508@gmail.com</a>
+      <a class="contato-item" href="https://wa.me/5531991836993" target="_blank" rel="noopener"><small>WhatsApp</small>31-99183-6993</a>
       <a class="contato-item" href="#"><small>LinkedIn</small>a preencher</a>
-      <a class="contato-item" href="https://github.com/VictorFSoares" target="_blank" rel="noopener"><small>GitHub</small>VictorFSoares</a>
+      <a class="contato-item" href="https://github.com/EvaFSoares" target="_blank" rel="noopener"><small>GitHub</small>EvaFSoares</a>
       <a class="contato-item" href="#"><small>Instagram</small>a preencher</a>
     </div>
   </section>
